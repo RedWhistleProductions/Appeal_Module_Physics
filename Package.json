@@ -1,0 +1,7 @@
+{
+  "schema": "appeal.package.v1",
+  "id": "Appeal_Module_Physics",
+  "type": "Module",
+  "version": "1.0.0-beta.1",
+  "examples": "Physics_Examples"
+}

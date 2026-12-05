@@ -1,0 +1,8 @@
+{
+  "schema": "appeal.app.v1",
+  "id": "Physics_Examples",
+  "name": "Physics Examples",
+  "type": "Other",
+  "entry": "Appeal/Examples/Physics/Collision_3D.Appeal",
+  "version": "0.1.0"
+}
